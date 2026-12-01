@@ -89,8 +89,8 @@
         }
 
         .image {
-            width: 150px;
-            height: 200px;
+            width: 250px;
+            height: 300px;
             background: #3c0b17;
             display: flex;
             align-items: center;
