@@ -89,14 +89,15 @@
         }
 
         .image {
-            width: 350px;
-            height: 400px;
+            width: 150px;
+            height: 200px;
             background: #3c0b17;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
             padding: 30px;
+            overflow: hidden;
         }
 
         .image p {
